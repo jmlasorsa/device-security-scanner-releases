@@ -9,7 +9,7 @@ The newest version of Device Security Scanner for the field laptop. These links 
 
 Not sure which Mac file? Apple menu > About This Mac shows "Chip: Apple M..." or "Processor: Intel".
 
-Mac: double-click the downloaded file. The first time, macOS says it cannot verify it: click Done, open System Settings > Privacy & Security, scroll down and click Open Anyway. Then Continue and Install. The app is in the Applications folder.
+Mac: double-click the downloaded file. The installer is signed by LaSorsa and Associates and checked by Apple, so it opens right away. Click Continue and Install. The app is in the Applications folder.
 
 Windows: double-click the Setup file. If Windows says "Windows protected your PC", click More info, then Run anyway. The app is in the Start menu and on the desktop.
 
